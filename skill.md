@@ -215,3 +215,11 @@ posisi muka, penataan font, dan filter v2 sudah pas — v3 salah karena
 mengubah semuanya padahal kritiknya hanya potongan, transisi, alur,
 dan teks acak. Sebelum render revisi, daftar dulu: yang dikritisi vs
 yang sudah bagus dan wajib dipertahankan persis.
+
+## Skill adalah kontrak
+
+Semua yang sudah diterapkan ke skill ini adalah kontrak. Setiap render
+WAJIB membaca skill.md + preferences.json + templates/ dulu dan mengikuti
+persis. DILARANG seenaknya mengubah layout, muka, font, filter, warna,
+alur, atau teks di luar yang tertulis di skill dan kritik Liam. Kalau
+ada yang belum tertulis di skill, tanya Liam dulu, jangan karang sendiri.
