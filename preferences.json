@@ -23,7 +23,11 @@
   "motion": {
     "karaoke": "kata belum diucapkan lime redup 40-50%, menyala terang tepat onset ucapan; hanya satu fokus terang",
     "enter": "fade + blur menajam + scale 94%->100%, 180-400ms ease-out, tanpa bounce/slide besar",
-    "stagger_ms": {"support_top": 0, "keyword": "100-200", "support_bottom": "200-350"},
+    "stagger_ms": {
+      "support_top": 0,
+      "keyword": "100-200",
+      "support_bottom": "200-350"
+    },
     "exit": "cut atau fade 120-200ms di jangkar yang sama",
     "camera": "hard cut punch-in/out antarfrasa + zoom halus 2-4% dalam shot",
     "sync": "beat kemunculan font harus sesuai omongan, kata-per-kata"
@@ -32,5 +36,12 @@
     "moment_finding": "momen + saran hook dicari lewat AI lain (Gemini) oleh HEPHAESTUS, bukan Liam",
     "cutting": "video di-CUT per segmen momen bersih di batas kalimat dulu, baru subtitle ditempel per beat; jangan ditempel semua sekaligus"
   },
-  "sfx": "pop kata/kartu, whoosh transisi, click label, ding highlight, riser sebelum payoff, thud kata raksasa; katalog MyInstants dengan cek lisensi, file berhak cipta tidak dibundel"
+  "sfx": "pop kata/kartu, whoosh transisi, click label, ding highlight, riser sebelum payoff, thud kata raksasa; katalog MyInstants dengan cek lisensi, file berhak cipta tidak dibundel",
+  "mandatory": {
+    "hook_first_frame": "wajib 0-2 detik, tanpa hook = gagal",
+    "per_word_entrance": "tiap kata masuk satu-satu sesuai beat omongan, dilarang semua teks tampil sekaligus, dilarang redup lama",
+    "split_stack": "dua pembicara wajib stack atas-bawah seamless sepanjang klip, dilarang crop tengah kosong",
+    "safe_margin": "8-10%, tidak ada teks kepotong tepi",
+    "qa_frames": "periksa frame 0.5/3/7/tengah/akhir sebelum kirim"
+  }
 }

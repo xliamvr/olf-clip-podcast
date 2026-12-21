@@ -129,3 +129,30 @@ Jangan mengarang aturan campaign; tanya saya bila brief tidak menyebutnya.
   Video di-cut per segmen momen bersih di batas kalimat dulu, baru
   subtitle ditempel per beat; jangan ditempel semua sekaligus.
 - Parameter lengkap: `preferences.json`.
+
+## Upgrade wajib (koreksi Liam 2026-12-21, dari contoh gagal)
+
+Contoh pertama ditolak karena: teks kepotong tepi, kata kunci redup
+kelamaan, tidak ada hook, teks masuk sekaligus, video tidak di-split.
+Aturan berikut WAJIB, melanggar = render gagal:
+
+1. **Hook wajib frame pertama (0-2 detik):** teks hook besar dari momen
+   (saran Gemini), lime hanya kata penting + pendukung putih kecil,
+   masuk dengan animasi. Klip tanpa hook = gagal.
+2. **Transisi masuk PER KATA sesuai beat omongan:** tiap kata/frasa
+   muncul satu-satu tepat saat diucapkan (fade+blur menajam+scale
+   94%->100%, 180-300ms). DILARANG semua teks langsung tampil sekaligus.
+   Kata yang belum diucapkan jangan ditampilkan redup lama; tampil
+   hanya saat gilirannya, kata penting lime menyala saat diucapkan.
+3. **Split stack wajib untuk dua pembicara:** stack atas-bawah seamless
+   sepanjang klip, crop wajah kedua pembicara, ukuran kepala sama.
+   DILARANG crop tengah kosong (meja/ruang) dan dilarang band hitam.
+   Satu pembicara saja yang boleh full layar.
+4. **Margin aman 8-10%:** tidak ada teks kepotong tepi frame, periksa
+   lebar kata kunci + pendukung sebelum render.
+5. **QA frame wajib sebelum kirim:** ekstrak frame detik 0,5 / 3 / 7 /
+   tengah / akhir, periksa visual sendiri: hook ada, dua wajah terlihat,
+   teks utuh dalam frame, hierarki lime hanya kata penting. Ada yang
+   kepotong/kosong/redup kelamaan = perbaiki dulu, jangan kirim.
+6. Timing kata dari auto-caption diinterpolasi per kata dalam frasa;
+   nyatakan batas itu jujur di laporan.
