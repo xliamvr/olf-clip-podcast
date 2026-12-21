@@ -361,3 +361,10 @@ Patokan font yang dipakai dan diterima Liam di contoh PWK v4:
 - Opening simple saja dengan SFX.
 - Closing ada transisi seperti glitch atau pudar (fade) dengan
   tambahan SFX, begitu juga opening.
+
+## Status 2026-12-21 malam — dinilai Liam "naise good"
+Contoh PWK v5 (hook Dance Sejak Umur 13, opening simple + SFX,
+closing glitch/fade + SFX, ending tuntas) dinilai Liam bagus.
+Untuk hari ini cukup, tambahan nanti. Skill ini siap diterapkan
+ke ORPHEUS apa adanya: baca skill.md + preferences.json +
+templates/ sebelum render, patuhi aturan mutlak, jangan seenaknya.
