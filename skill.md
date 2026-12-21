@@ -316,3 +316,11 @@ Fokus: Podcast Clipping (olf-clip-podcast), tanpa pengecualian.
   crop tengah kosong meja/ruang, zoom beda atas-bawah.
 - QA visual sebelum kirim: lihat sendiri hasilnya. Muka kecil,
   tidak tengah, kepotong, atau tidak simetris = gagal, crop ulang.
+
+## Aturan subtitle bawaan video sumber (Liam)
+- Kalau video yang mau di-clip sudah ada subtitle/teksnya dan jelas
+  terbaca serta tidak ke-crop: pakai itu, jangan tambah subtitle sendiri.
+- Kalau subtitle bawaan tidak jelas atau ke-crop: baru pakai subtitle
+  gaya skill (Inter Tight, lime hanya kata penting, per kata beat presisi).
+- Kalau video sumber memang benar-benar tidak ada subtitle/teks
+  semacamnya: pakai subtitle skill semua, all in.
