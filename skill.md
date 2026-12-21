@@ -252,3 +252,9 @@ bawah vokal + ducking.
 - Kalau tidak ada keterangan dan bebas clip: lakukan cara menyuruh
   Gemini (prompt + persiapan resmi). Kalau ada keterangan/brief: suruh
   Gemini juga dan sesuaikan dengan brief itu.
+
+## Beat font presisi (Liam, 2026-12-21)
+
+Kemunculan font WAJIB sesuai omongan, beat-nya harus presisi: tiap kata
+muncul tepat saat kata itu diucapkan, tidak mendahului, tidak terlambat,
+tidak acak. Verifikasi timing per kata sebelum kirim.
