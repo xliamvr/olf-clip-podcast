@@ -63,7 +63,7 @@ dibayar oleh isi klip. Frame pertama sudah terlihat seperti klip jadi
   sisakan jeda napas 0,12-0,25 detik agar ritme manusia tidak hilang.
 - Snap semua cut ke batas kata dari timestamp Whisper; jangan memotong suku kata.
 - Layout: satu pembicara dekat tengah = crop/follow 9:16; dua pembicara =
-  stack atas-bawah atau blur-canvas; jangan crop yang memotong wajah kedua.
+  stack atas-bawah seamless; jangan crop yang memotong wajah kedua. DILARANG blur-canvas/blur-fill.
 - Zoom punch 105-112% hanya pada kata penekanan, maksimal sekali per 4-6 detik.
 - B-roll hanya untuk menyebut tempat/produk/data; wajah pembicara tetap jangkar.
 - SFX sangat hemat: whoosh halus pada pergantian pembicara bila perlu, tanpa
@@ -304,3 +304,15 @@ Fokus: Podcast Clipping (olf-clip-podcast), tanpa pengecualian.
 - Cari momen dari video sumber, screenshot Liam jangan ikut dipakai.
 - QA frame sebelum kirim: ukuran muka, tengah, simetris. Beda dari
   patokan = crop ulang, jangan kirim.
+
+## Urusan crop muka split — wajib, jangan asal crop lebar
+- Split BUKAN crop lebar asal dua orang kelihatan. Tiap panel di-crop
+  rapat ke orangnya: muka besar sesuai patokan, agak tengah panel,
+  kepala tidak kepotong atas/bawah panel, badan di dalam frame.
+- Ukuran muka panel atas = panel bawah. Kalau satu panel mukanya
+  kecil/jauh, crop panel itu lebih rapat; panel yang sudah pas
+  jangan dizoom lagi.
+- Dilarang: muka kecil di pojok, muka kepotong sambungan split,
+  crop tengah kosong meja/ruang, zoom beda atas-bawah.
+- QA visual sebelum kirim: lihat sendiri hasilnya. Muka kecil,
+  tidak tengah, kepotong, atau tidak simetris = gagal, crop ulang.
