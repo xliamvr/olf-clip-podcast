@@ -355,3 +355,9 @@ Patokan font yang dipakai dan diterima Liam di contoh PWK v4:
 - Contoh: contoh-video-pwk-v4.mp4 (Kenji senang dance, 46,4 detik).
   Font seperti ini yang dipertahankan; kritik hanya ke bagian yang
   disebut Liam, bagian lain jangan disentuh.
+
+## Opening dan closing wajib (Liam)
+- Opening dan closing harus ada, ending tidak menggantung.
+- Opening simple saja dengan SFX.
+- Closing ada transisi seperti glitch atau pudar (fade) dengan
+  tambahan SFX, begitu juga opening.
