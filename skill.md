@@ -184,3 +184,14 @@ hook-setup-eskalasi-payoff-ending/loop, timestamp asli jam:menit:detik,
 tanpa mengarang, sisir awal-tengah-akhir, catatan cek manual, sensor,
 BGM, framing, caption+hashtag). HEPHAESTUS yang menjalankannya ke
 Gemini, bukan Liam.
+
+## Persiapan sebelum Gemini + kualitas sumber
+
+Wajib siapkan 5 hal di `templates/persiapan-gemini.md` sebelum kirim
+prompt: siapa host/tamu, tujuan (share/saves/komentar) + pantangan,
+konteks isu, trik video >1 jam (minta perdetail/ganti kandidat, jangan
+ulang dari awal), cek manual timestamp sebelum motong. Pakai format
+siap pakai di file itu.
+
+Video sumber SELALU HD minimal 1080p; kalau ada lebih tinggi pakai yang
+lebih tinggi. Dilarang di bawah 1080p.
