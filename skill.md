@@ -195,3 +195,14 @@ siap pakai di file itu.
 
 Video sumber SELALU HD minimal 1080p; kalau ada lebih tinggi pakai yang
 lebih tinggi. Dilarang di bawah 1080p.
+
+## Standar klip siap upload (dari Liam)
+
+Seluruh produksi klip WAJIB mengikuti `templates/standar-klip-siap-upload.md`:
+alur hook-setup-eskalasi-payoff-ending loop, cut hanya di batas ucapan
+bulat + sisa napas 0,2-0,3 dtk + ruang reaksi 0,5-1 dtk, no splicing
+out-of-context, sambungan ditutup angle/zoom/reaction/J-L cut/crossfade,
+color correction+grading per mood, LUT tipis 20-40%, framing mata
+sepertiga atas, subtitle 1-2 baris zona aman, audio -14 LUFS peak -1 dB,
+BGM ducking bebas klaim, SFX sesuai mood, sensor kata kasar, export
+1080x1920 H.264 30fps bitrate 10-15 Mbps Rec.709.
