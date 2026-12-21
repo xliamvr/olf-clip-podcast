@@ -260,3 +260,9 @@ muncul tepat saat kata itu diucapkan, tidak mendahului, tidak terlambat,
 tidak acak. Verifikasi timing per kata sebelum kirim.
 - Per kata: font muncul satu kata demi satu kata mengikuti ucapan.
   DILARANG langsung semua kata/frasa muncul sekaligus.
+
+## Muka di tengah (Liam, 2026-12-21)
+
+Di setiap klip podcast, muka pembicara WAJIB di tengah frame tiap panel,
+dizoom secukupnya supaya badan di dalam frame, jangan melebar keluar.
+Berlaku panel atas maupun bawah.
