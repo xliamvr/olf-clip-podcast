@@ -324,3 +324,7 @@ Fokus: Podcast Clipping (olf-clip-podcast), tanpa pengecualian.
   gaya skill (Inter Tight, lime hanya kata penting, per kata beat presisi).
 - Kalau video sumber memang benar-benar tidak ada subtitle/teks
   semacamnya: pakai subtitle skill semua, all in.
+Penegasan Liam: (1) subtitle bawaan pas di layar dan masih bisa
+dibaca = jangan pakai subtitle sendiri. (2) subtitle bawaan ada
+tapi ke-crop/ke-cut kepotong saat kita crop = tetap pakai subtitle
+skill. (3) video full tidak ada subtitle = wajib beri subtitle skill.
