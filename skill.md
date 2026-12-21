@@ -289,3 +289,18 @@ skill wajib mengikutinya, dilarang crop seenaknya.
 8. MELANGGAR SATU ATURAN = PEKERJAAN GAGAL TOTAL. Hentikan dan
    ulangi dari awal sesuai aturan.
 Fokus: Podcast Clipping (olf-clip-podcast), tanpa pengecualian.
+
+## Aturan muka dan layout — patokan contoh disetujui Liam
+- Patokannya MUKA, bukan ukuran video. Ukuran muka sama seperti
+  contoh split+sendiri yang disetujui Liam di setiap clipping.
+- Muka agak tengah tiap panel/frame, jangan terlalu samping.
+  Badan di dalam frame, skala badan atas = bawah simetris.
+  Panel yang sudah pas jangan dizoom lagi, sesuaikan panel satunya.
+- Frame 2 orang ngomong: split atas-bawah seamless, tiap muka
+  tengah panelnya. Frame 1 orang doang: full 9:16, tidak split,
+  jangan terlalu zoom in.
+- Videonya mentok dan terlalu zoom: tidak apa-apa, terima apa
+  adanya. Dilarang blur-fill, band hitam, gepeng/stretch.
+- Cari momen dari video sumber, screenshot Liam jangan ikut dipakai.
+- QA frame sebelum kirim: ukuran muka, tengah, simetris. Beda dari
+  patokan = crop ulang, jangan kirim.
