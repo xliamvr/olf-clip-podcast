@@ -341,3 +341,17 @@ skill. (3) video full tidak ada subtitle = wajib beri subtitle skill.
   kebagian teks di panel atas, yang bawah ada teks di panel bawah,
   sesuai siapa yang ngomong. Jangan ngacak/satu teks melayang
   tidak jelas milik siapa.
+
+## Font contoh PWK v4 — dinilai Liam "not bad" (2026-12-21)
+Patokan font yang dipakai dan diterima Liam di contoh PWK v4:
+- Inter Tight Bold, kata kunci Title Case lime #C9FF3F hanya kata
+  penting, lebar mayoritas 73-75% frame (frasa pendek boleh lebih
+  sempit, jangan dipaksa raksasa), zona dada.
+- Putih SemiBold 0,40x kata kunci, nempel padat di atas, rata tepi
+  kiri kata kunci. Teks bawah bercelah, jangan nempel.
+- Tracking rapat, glow lime lembut tipis, tanpa outline/stabilo/
+  kotak/border/scrim.
+- Muncul per kata sesuai beat omongan, hook frame pertama tidak dobel.
+- Contoh: contoh-video-pwk-v4.mp4 (Kenji senang dance, 46,4 detik).
+  Font seperti ini yang dipertahankan; kritik hanya ke bagian yang
+  disebut Liam, bagian lain jangan disentuh.
