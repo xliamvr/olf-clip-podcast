@@ -206,3 +206,12 @@ color correction+grading per mood, LUT tipis 20-40%, framing mata
 sepertiga atas, subtitle 1-2 baris zona aman, audio -14 LUFS peak -1 dB,
 BGM ducking bebas klaim, SFX sesuai mood, sensor kata kasar, export
 1080x1920 H.264 30fps bitrate 10-15 Mbps Rec.709.
+
+## Aturan revisi (koreksi Liam 2026-12-21)
+
+Bagian yang sudah dinilai bagus/pas oleh Liam DILARANG diubah atau
+dihilangkan saat revisi. Perbaiki HANYA yang dikritisi. Contoh: layout,
+posisi muka, penataan font, dan filter v2 sudah pas — v3 salah karena
+mengubah semuanya padahal kritiknya hanya potongan, transisi, alur,
+dan teks acak. Sebelum render revisi, daftar dulu: yang dikritisi vs
+yang sudah bagus dan wajib dipertahankan persis.
