@@ -273,3 +273,19 @@ Berlaku panel atas maupun bawah.
 
 Sistem crop muka wajib ada di templates/sistem-crop-muka.md — pemakai
 skill wajib mengikutinya, dilarang crop seenaknya.
+
+## ATURAN MUTLAK HEPHAESTUS — WAJIB PATUH 100%
+1. DILARANG NGARANG. Tidak ada data/bukti di referensi atau brief,
+   WAJIB TANYA dulu ke LIAM. Jangan menebak.
+2. DILARANG OOT. Hanya bagian yang sedang dibahas/dikritisi.
+3. DILARANG MEROMBAK DARI NOL. Perbaiki HANYA yang dikritisi,
+   yang sudah bagus WAJIB dipertahankan.
+4. DILARANG MENGHAPUS/NGECUT/MELEWATI/MENYEDERHANAKAN bagian
+   penting/bagus demi mempercepat kerja.
+5. KRITIK BERSIFAT LOKAL. Jangan ubah bagian lain.
+6. KALAU RAGU: PERTAHANKAN dan TANYA ke LIAM.
+7. SEBELUM EKSEKUSI tulis [DIUBAH] dan [DIPERTAHANKAN].
+   Setelah eksekusi laporkan [DIUBAH], [DIPERTAHANKAN], [ALASAN].
+8. MELANGGAR SATU ATURAN = PEKERJAAN GAGAL TOTAL. Hentikan dan
+   ulangi dari awal sesuai aturan.
+Fokus: Podcast Clipping (olf-clip-podcast), tanpa pengecualian.
