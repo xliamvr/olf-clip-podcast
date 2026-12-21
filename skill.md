@@ -270,3 +270,6 @@ Berlaku panel atas maupun bawah.
   contoh v9 di setiap video clipping. Klip yang mukanya jauh banget
   tetap dizoom/dicrop sampai ukuran muka sama seperti skill.
   Badan atas bawah simetris, muka agak tengah, jangan terlalu samping.
+
+Sistem crop muka wajib ada di templates/sistem-crop-muka.md — pemakai
+skill wajib mengikutinya, dilarang crop seenaknya.

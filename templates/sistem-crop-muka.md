@@ -1,0 +1,21 @@
+# Sistem crop muka — wajib, jangan seenaknya
+
+Pemakai skill (Muse/AI siapa pun) DILARANG crop asal. Ikuti urutan ini:
+
+1. Baca skill.md + preferences.json + file ini sebelum render.
+2. Ukur muka di frame sumber: lebar muka (pipi ke pipi) dan tinggi
+   kepala (dagu ke atas kepala) tiap pembicara.
+3. Patokan hasil: muka sebesar contoh v9 — lebar muka ±22-28% lebar
+   frame 1080, tinggi kepala ±28-34% tinggi panel. Bukan patokan
+   ukuran video: klip jauh dizoom, klip dekat di-zoom-out, sampai
+   ukuran muka sama.
+4. Posisi: muka agak tengah tiap panel, jangan terlalu samping.
+   Badan di dalam frame, jangan melebar keluar.
+5. Simetris: skala badan panel atas = panel bawah. Panel yang sudah
+   pas jangan dizoom lagi; sesuaikan panel satunya.
+6. Satu pembicara full layar: patokan muka sama, muka di tengah.
+7. QA wajib sebelum kirim: ambil frame detik 0,5/3/7/tengah/akhir,
+   cek ukuran muka, posisi tengah, simetris atas-bawah. Kalau beda
+   dari patokan, crop ulang, jangan kirim.
+8. Dilarang: crop tengah kosong, band hitam, muka kepotong tepi,
+   badan keluar frame, zoom beda atas-bawah.
