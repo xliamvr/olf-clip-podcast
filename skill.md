@@ -249,3 +249,6 @@ brief. Lalu lakukan pencarian: judul yang pas, konten yang pas, klip
 yang pas, momen yang pas, caption yang pas, dan alur yang jelas.
 BGM: cari yang terbaik dan bebas klaim (lihat SOP BGM), volume jauh di
 bawah vokal + ducking.
+- Kalau tidak ada keterangan dan bebas clip: lakukan cara menyuruh
+  Gemini (prompt + persiapan resmi). Kalau ada keterangan/brief: suruh
+  Gemini juga dan sesuaikan dengan brief itu.
