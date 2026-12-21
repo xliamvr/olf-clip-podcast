@@ -39,3 +39,6 @@ Pemakai skill (Muse/AI siapa pun) DILARANG crop asal. Ikuti urutan ini:
   muka di tengah, jangan terlalu zoom in.
 - Dilarang blur-fill, band hitam, gepeng. Aturan ini diterapkan,
   bukan cuma dicatat. Perintah Liam langsung dikerjakan sesuai aturan.
+- Patokannya tetap MUKA. Tapi semisal videonya mentok dan hasilnya
+  terlalu zoom, ya sudah tidak apa-apa: terima apa adanya, jangan
+  dipaksa blur/gepeng/band hitam demi mengejar patokan.
