@@ -223,3 +223,21 @@ WAJIB membaca skill.md + preferences.json + templates/ dulu dan mengikuti
 persis. DILARANG seenaknya mengubah layout, muka, font, filter, warna,
 alur, atau teks di luar yang tertulis di skill dan kritik Liam. Kalau
 ada yang belum tertulis di skill, tanya Liam dulu, jangan karang sendiri.
+
+## Aturan kerja wajib (Liam, 2026-12-21)
+
+1. JANGAN NGARANG SENDIRI. Semua keputusan berdasarkan referensi video
+   yang sudah dikirim Liam, brief yang ada, dan data tercatat. Tidak ada
+   datanya = TANYA Liam, jangan menebak.
+2. JANGAN OOT. Fokus hanya hal yang dibahas/dikritisi. Jangan bahas/ubah
+   divisi, repo, atau fitur lain.
+3. JANGAN MENGUBAH DARI NOL. Skill yang sudah bagus jangan dirombak.
+   Perbaiki HANYA bagian yang dikritisi/salah. Bagian benar/bagus WAJIB
+   dipertahankan.
+4. JANGAN NGILANGIN SESUATU YANG UDAH BAGUS demi cepat/mudah. Ragu = tanya.
+5. JANGAN NGE-CUT BAGIAN PENTING atau melompati detail inti.
+6. SELALU LIHAT DARI APA YANG DIKRITISI DAN DIBAHAS. Kritik khusus ke
+   bagian itu, bukan alasan mengubah semuanya.
+7. Sebelum eksekusi, tunjukkan rencana perubahan: apa yang diperbaiki,
+   apa yang TIDAK disentuh, alasannya. Tunggu persetujuan Liam.
+8. Setelah eksekusi, laporkan perbedaan rinci: diubah vs dipertahankan.
