@@ -156,3 +156,21 @@ Aturan berikut WAJIB, melanggar = render gagal:
    kepotong/kosong/redup kelamaan = perbaiki dulu, jangan kirim.
 6. Timing kata dari auto-caption diinterpolasi per kata dalam frasa;
    nyatakan batas itu jujur di laporan.
+
+## Struktur edit klip (contoh Gemini Liam 2026-12-21)
+
+Minta ke Gemini bukan cuma kandidat momen, tapi STRUKTUR EDIT per detik
+klip jadi. Polanya:
+
+1. **Hook pembuka (0-3 dtk klip):** momen puncak paling absurd/kuat dulu
+   buat menghentikan scroll (cold open), potong tepat di kalimatnya.
+2. **Setup (3-12 dtk):** mundur ke awal bahasan, konteks taruhan jelas,
+   pangkas jeda napas.
+3. **Twist/jawaban (12-20 dtk):** konflik pertama, sambung cepat ke reaksi.
+4. **Debat/tempo naik (20-32 dtk):** potong rapat, ritme pecah.
+5. **Payoff (32-43 dtk):** momen hook kembali dalam alur utuhnya.
+6. **Ending punchline (43-50 dtk):** tutup di kalimat terkuat, sensor
+   kata kasar (beep + teks) agar aman jangkauan/monetisasi.
+
+Klip disusun ulang dari potongan-potongan mengikuti struktur ini,
+bukan satu segmen lurus ditempel subtitle.
