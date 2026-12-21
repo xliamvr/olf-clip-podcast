@@ -25,3 +25,6 @@ Pemakai skill (Muse/AI siapa pun) DILARANG crop asal. Ikuti urutan ini:
   atas-bawah, tiap muka di tengah panelnya, simetris.
 - Video berjalan hanya ada 1 orang doang: full satu layar, tidak split,
   muka di tengah, ukuran muka patokan skill.
+- Bagian 1 orang sendiri: jangan terlalu zoom in. Crop secukupnya,
+  muka di tengah, badan dan konteks meja/latar tetap kelihatan.
+- Crop selalu jaga rasio asli, dilarang gepeng/stretch.
