@@ -337,3 +337,7 @@ skill. (3) video full tidak ada subtitle = wajib beri subtitle skill.
 2. Topik berubah: baru boleh kasih transisi, jangan yang kaku.
    Lihat referensi VT awal yang dikirim Liam (fade/blur menajam,
    flash singkat, pergantian kartu, punch-in halus).
+- Split 2 orang: teks mengikuti tata letak panelnya. Yang atas
+  kebagian teks di panel atas, yang bawah ada teks di panel bawah,
+  sesuai siapa yang ngomong. Jangan ngacak/satu teks melayang
+  tidak jelas milik siapa.
