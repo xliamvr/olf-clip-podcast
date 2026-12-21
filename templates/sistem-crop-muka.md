@@ -30,3 +30,12 @@ Pemakai skill (Muse/AI siapa pun) DILARANG crop asal. Ikuti urutan ini:
 - Crop selalu jaga rasio asli, dilarang gepeng/stretch.
 - Output tetap 9:16 crop full. DILARANG blur-fill, band hitam,
   gepeng/stretch. Bagian sendiri jangan terlalu zoom in.
+
+## Aturan final Liam 2026-12-21
+- Cari momen dari video sumbernya. Contoh/screenshot Liam jangan ikut
+  dipakai sebagai footage.
+- Frame 2 orang ngomong: split atas-bawah seamless.
+- Frame 1 orang doang: full satu layar 9:16 crop, tidak split,
+  muka di tengah, jangan terlalu zoom in.
+- Dilarang blur-fill, band hitam, gepeng. Aturan ini diterapkan,
+  bukan cuma dicatat. Perintah Liam langsung dikerjakan sesuai aturan.
