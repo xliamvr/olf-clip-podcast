@@ -1,0 +1,36 @@
+{
+  "style_name": "OLF Podcast Lime Editorial",
+  "layout": {
+    "two_speakers": "stack atas-bawah seamless, tanpa band/garis hitam pemisah",
+    "one_speaker": "full satu layar",
+    "faces": "ukuran kepala dan tinggi mata disamakan antar-panel, presisi",
+    "text_zone": "zona tengah y 46-63% setinggi dada, atau zona atas y 9-29% di belakang kepala; tidak ada subtitle di y>65%"
+  },
+  "typography": {
+    "font": "Inter Tight (sans grotesque rapat)",
+    "keyword": "bold 700, Title Case, lebar 65-85% frame, margin kiri-kanan 8-15%",
+    "support": "semibold/bold 600-750, lowercase, ukuran sekitar 0.40x kata kunci, tidak boleh ikut dominan",
+    "alignment": "kata kecil rata mengikuti tepi kiri/kanan kata kunci, bukan rata tengah semua",
+    "leading": "baris atas padat nempel ke kata kunci (sedikit overlap), teks bawah ada celah jelas jangan nempel",
+    "tracking": "-2% sampai -3%"
+  },
+  "color": {
+    "keyword_lime": "#C9FF3F",
+    "support_white": "#FFFFFF",
+    "rule": "HIJAU LIME HANYA untuk teks/kata PENTING. Kata yang tidak penting jangan dihijaukan; tetap putih kecil. Satu fokus lime per beat.",
+    "glow": "glow lime lembut tipis, tanpa outline/stroke, tanpa stabilo, tanpa kotak latar, tanpa border, tanpa scrim"
+  },
+  "motion": {
+    "karaoke": "kata belum diucapkan lime redup 40-50%, menyala terang tepat onset ucapan; hanya satu fokus terang",
+    "enter": "fade + blur menajam + scale 94%->100%, 180-400ms ease-out, tanpa bounce/slide besar",
+    "stagger_ms": {"support_top": 0, "keyword": "100-200", "support_bottom": "200-350"},
+    "exit": "cut atau fade 120-200ms di jangkar yang sama",
+    "camera": "hard cut punch-in/out antarfrasa + zoom halus 2-4% dalam shot",
+    "sync": "beat kemunculan font harus sesuai omongan, kata-per-kata"
+  },
+  "workflow": {
+    "moment_finding": "momen + saran hook dicari lewat AI lain (Gemini) oleh HEPHAESTUS, bukan Liam",
+    "cutting": "video di-CUT per segmen momen bersih di batas kalimat dulu, baru subtitle ditempel per beat; jangan ditempel semua sekaligus"
+  },
+  "sfx": "pop kata/kartu, whoosh transisi, click label, ding highlight, riser sebelum payoff, thud kata raksasa; katalog MyInstants dengan cek lisensi, file berhak cipta tidak dibundel"
+}

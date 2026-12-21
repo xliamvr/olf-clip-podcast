@@ -106,3 +106,26 @@ Jangan mengarang aturan campaign; tanya saya bila brief tidak menyebutnya.
 - Satu pertanyaan komentar tersemat yang mengundang balasan.
 - Skor momen + alasan satu baris + sinyal apa saja yang tersedia.
 - Laporan jujur: aproksimasi apa yang dibuat (mis. timing kata dari SRT).
+
+## Gaya final OLF Podcast Lime Editorial (dikunci Liam 2026-12-21)
+
+- Layout: dua pembicara stack atas-bawah seamless tanpa band hitam; satu
+  pembicara full satu layar; wajah presisi, ukuran kepala dan tinggi mata
+  disamakan antar-panel.
+- Font: Inter Tight. Kata kunci bold Title Case selebar 65-85% frame di
+  zona dada y 46-63% (atau zona atas y 9-29% di belakang kepala).
+- Kata pendukung putih kecil sekitar 0,40x kata kunci, tidak ikut dominan,
+  rata mengikuti tepi kiri/kanan kata kunci. Baris atas padat nempel ke
+  kata kunci; teks bawah ada celah jelas, jangan nempel.
+- **Hijau lime #C9FF3F HANYA untuk teks/kata PENTING.** Kata yang tidak
+  penting jangan dihijaukan semua; tetap putih kecil. Satu fokus lime
+  per beat. Glow lembut tipis, tanpa outline, stabilo, kotak, border, scrim.
+- Gerakan: karaoke per kata (belum diucapkan = lime redup 40-50%, menyala
+  tepat onset ucapan), masuk fade+blur+scale 94%->100% 180-400ms ease-out
+  tanpa bounce/slide, stagger kecil 0 / kunci +100-200ms / bawah +200-350ms,
+  ganti frasa cut/fade 120-200ms, kamera hard cut punch-in/out + zoom 2-4%.
+  Beat kemunculan font wajib sesuai omongan.
+- Momen dan saran hook dicari lewat AI lain (Gemini) oleh HEPHAESTUS.
+  Video di-cut per segmen momen bersih di batas kalimat dulu, baru
+  subtitle ditempel per beat; jangan ditempel semua sekaligus.
+- Parameter lengkap: `preferences.json`.
