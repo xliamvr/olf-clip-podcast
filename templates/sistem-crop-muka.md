@@ -19,3 +19,9 @@ Pemakai skill (Muse/AI siapa pun) DILARANG crop asal. Ikuti urutan ini:
    dari patokan, crop ulang, jangan kirim.
 8. Dilarang: crop tengah kosong, band hitam, muka kepotong tepi,
    badan keluar frame, zoom beda atas-bawah.
+
+## Bedakan jumlah orang di frame
+- 2 orang masih ngomong dan ada di frame yang sama: tetap split/stack
+  atas-bawah, tiap muka di tengah panelnya, simetris.
+- Video berjalan hanya ada 1 orang doang: full satu layar, tidak split,
+  muka di tengah, ukuran muka patokan skill.
