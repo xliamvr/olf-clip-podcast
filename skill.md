@@ -241,3 +241,11 @@ ada yang belum tertulis di skill, tanya Liam dulu, jangan karang sendiri.
 7. Sebelum eksekusi, tunjukkan rencana perubahan: apa yang diperbaiki,
    apa yang TIDAK disentuh, alasannya. Tunggu persetujuan Liam.
 8. Setelah eksekusi, laporkan perbedaan rinci: diubah vs dipertahankan.
+
+## Alur kerja per brief (Liam, 2026-12-21)
+
+Kalau Liam menyuruh clipping video: baca brief dulu, sesuaikan dengan
+brief. Lalu lakukan pencarian: judul yang pas, konten yang pas, klip
+yang pas, momen yang pas, caption yang pas, dan alur yang jelas.
+BGM: cari yang terbaik dan bebas klaim (lihat SOP BGM), volume jauh di
+bawah vokal + ducking.
