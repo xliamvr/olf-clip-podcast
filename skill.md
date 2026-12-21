@@ -1,0 +1,108 @@
+# OLF Clip Podcast — SOP Skill
+
+- **Nama skill:** `olf_clip_podcast`
+- **Pilar:** PODCAST
+- **Fokus:** podcast, interview, webinar, dan talking-head dua orang
+- **Durasi:** 30-75 detik (default 35-55)
+- **Output:** 1080x1920 (9:16), H.264 + AAC, loudness sekitar -14 LUFS,
+  true peak <= -1,5 dBTP, faststart.
+
+## Gerbang hak (sebelum apa pun)
+
+- Pastikan sumber boleh di-clip: campaign resmi, video sendiri, atau izin
+  kreator yang jelas. Hak tidak jelas = berhenti dan tanya pemilik brief.
+- Catat aturan campaign dari brief asli: platform, durasi min/maks, kredit,
+  hashtag/tag, watermark, disclosure, larangan edit, deadline, payout.
+- Aturan campaign mengalahkan semua default di file ini. Jangan mengarang
+  aturan yang tidak tertulis.
+- Setiap output membawa kredit sumber: kreator, judul asli, link asli,
+  kecuali brief campaign mengatur format kredit lain.
+
+## Memilih momen
+
+- Cari kalimat yang berdiri sendiri: klaim berani, pengakuan, angka mengejutkan,
+  kontradiksi, cerita mini dengan payoff, atau jawaban yang membalik pertanyaan.
+- Satu klip satu topik. Bila pembicara berganti topik di tengah, potong di
+  pergantian itu atau jadikan dua kandidat.
+- Penalti: mulai di tengah pikiran, butuh konteks episode, dua suara tumpang
+  tindih, tawa panjang tanpa isi, nama/istilah yang tidak bisa diverifikasi.
+- Cold open boleh memakai kalimat payoff di depan hanya bila makna tidak
+  berubah; setelah itu kembali ke awal alami tanpa mengulang kalimat yang sama.
+
+### Skor prioritas (total 100)
+
+| Sinyal | Bobot |
+|---|---:|
+| heatmap Most Replayed | 25% |
+| komentar bertimestamp | 15% |
+| hook kalimat pembuka | 20% |
+| payoff/keutuhan ide | 20% |
+| emosi/kontras pendapat | 10% |
+| kejelasan mandiri | 10% |
+
+Sinyal yang tidak tersedia dicatat apa adanya dan bobotnya dinormalisasi
+ulang ke sinyal yang ada. Skor adalah urutan review, bukan ramalan views.
+Tampilkan kandidat teratas beserta alasan satu baris sebelum render bila
+brief bersifat eksplorasi; render langsung bila brief sudah memerintahkan produksi.
+
+## Hook 0-3 detik
+
+Buat selalu 3 varian, rekomendasikan satu:
+
+1. Klaim: "[klaim paling berani]" — visual wajah pembicara saat mengucapkannya.
+2. Pertanyaan: "Kenapa [hal umum] justru salah?" — jawabannya wajib ada di klip.
+3. Angka: "[angka] [satuan] dalam [waktu]" — hanya angka yang benar-benar disebut.
+
+Banner hook maksimal 7 kata, terbaca dalam 2 detik pertama, dan wajib
+dibayar oleh isi klip. Frame pertama sudah terlihat seperti klip jadi
+(ia menjadi cover/autoplay frame).
+
+## Edit dan reframe
+
+- Cut filler (`eh`, `anu`, pengulangan awal kalimat) dan silence >0,35 detik;
+  sisakan jeda napas 0,12-0,25 detik agar ritme manusia tidak hilang.
+- Snap semua cut ke batas kata dari timestamp Whisper; jangan memotong suku kata.
+- Layout: satu pembicara dekat tengah = crop/follow 9:16; dua pembicara =
+  stack atas-bawah atau blur-canvas; jangan crop yang memotong wajah kedua.
+- Zoom punch 105-112% hanya pada kata penekanan, maksimal sekali per 4-6 detik.
+- B-roll hanya untuk menyebut tempat/produk/data; wajah pembicara tetap jangkar.
+- SFX sangat hemat: whoosh halus pada pergantian pembicara bila perlu, tanpa
+  pop pada setiap caption. Musik (bila brief mengizinkan) jauh di bawah suara.
+- Grading: skin tone natural, kontras lembut; jangan filter yang mengubah
+  warna kulit atau membuat teks latar tidak terbaca.
+
+Parameter teknis lengkap: `references/parameters.json`.
+Pipeline terbuka yang disarankan: Whisper/faster-whisper untuk timestamp
+kata, FFmpeg + libass untuk cut/reframe/caption/loudnorm, Remotion/GSAP
+(paused-seek deterministik) untuk grafik/teks programatik bila dibutuhkan.
+
+## Subtitle kinetik
+
+- 3 kata per grup, kata terucap di-highlight, nama orang/brand dicek ejaannya; terjemahkan ke Bahasa Indonesia lisan yang ringkas bila sumber berbahasa Inggris.
+- Zona aman: hindari 14% atas dan 20-25% bawah frame (UI platform),
+  margin samping minimal 60px pada lebar 1080.
+- Ukuran caption minimal sekitar 56px pada 1080x1920, kontras tinggi,
+  outline/shadow cukup agar terbaca di atas frame terang.
+- Gaya siap pakai: `templates/subtitle-style.ass`. Path file caption untuk
+  FFmpeg jangan mengandung spasi/titik dua.
+
+## Contoh prompt siap eksekusi
+
+```text
+Pakai skill olf_clip_podcast dari repo ini. Sumber: [link/file podcast].
+Brief campaign: [tempel brief asli / tulis 'video sendiri' / 'izin kreator'].
+Target: [TikTok/Reels/Shorts], [jumlah] klip, durasi 30-75 detik, caption Bahasa Indonesia.
+Kerjakan: gerbang hak -> transkrip kata-per-kata -> ranking momen dengan alasan ->
+3 varian hook per klip -> render 1080x1920 -> QC -> paket siap posting + kredit sumber.
+Jangan mengarang aturan campaign; tanya saya bila brief tidak menyebutnya.
+```
+
+## Paket output per klip
+
+- File MP4 1080x1920 + cover (frame terkuat + judul + label PODCAST).
+- Judul hook-first di bawah 60 karakter.
+- Caption posting dengan kredit sumber persis aturan brief.
+- 3-5 hashtag relevan (niche dulu, tanpa spam #fyp).
+- Satu pertanyaan komentar tersemat yang mengundang balasan.
+- Skor momen + alasan satu baris + sinyal apa saja yang tersedia.
+- Laporan jujur: aproksimasi apa yang dibuat (mis. timing kata dari SRT).
