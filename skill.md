@@ -174,3 +174,13 @@ klip jadi. Polanya:
 
 Klip disusun ulang dari potongan-potongan mengikuti struktur ini,
 bukan satu segmen lurus ditempel subtitle.
+
+## Prompt Gemini resmi (dari Liam)
+
+Mencari momen + blueprint edit WAJIB memakai prompt persis di
+`templates/gemini-prompt.md` (produser/editor short-form: pemetaan
+minimal 5 kandidat per nuansa + blueprint lengkap 1 klip terbaik
+hook-setup-eskalasi-payoff-ending/loop, timestamp asli jam:menit:detik,
+tanpa mengarang, sisir awal-tengah-akhir, catatan cek manual, sensor,
+BGM, framing, caption+hashtag). HEPHAESTUS yang menjalankannya ke
+Gemini, bukan Liam.
