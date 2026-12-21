@@ -266,3 +266,7 @@ tidak acak. Verifikasi timing per kata sebelum kirim.
 Di setiap klip podcast, muka pembicara WAJIB di tengah frame tiap panel,
 dizoom secukupnya supaya badan di dalam frame, jangan melebar keluar.
 Berlaku panel atas maupun bawah.
+- Ukuran muka patokannya MUKA, bukan ukuran video: muka harus sebesar
+  contoh v9 di setiap video clipping. Klip yang mukanya jauh banget
+  tetap dizoom/dicrop sampai ukuran muka sama seperti skill.
+  Badan atas bawah simetris, muka agak tengah, jangan terlalu samping.
