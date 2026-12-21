@@ -28,3 +28,5 @@ Pemakai skill (Muse/AI siapa pun) DILARANG crop asal. Ikuti urutan ini:
 - Bagian 1 orang sendiri: jangan terlalu zoom in. Crop secukupnya,
   muka di tengah, badan dan konteks meja/latar tetap kelihatan.
 - Crop selalu jaga rasio asli, dilarang gepeng/stretch.
+- Output tetap 9:16 crop full. DILARANG blur-fill, band hitam,
+  gepeng/stretch. Bagian sendiri jangan terlalu zoom in.
