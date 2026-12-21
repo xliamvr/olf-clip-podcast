@@ -258,3 +258,5 @@ bawah vokal + ducking.
 Kemunculan font WAJIB sesuai omongan, beat-nya harus presisi: tiap kata
 muncul tepat saat kata itu diucapkan, tidak mendahului, tidak terlambat,
 tidak acak. Verifikasi timing per kata sebelum kirim.
+- Per kata: font muncul satu kata demi satu kata mengikuti ucapan.
+  DILARANG langsung semua kata/frasa muncul sekaligus.
