@@ -392,3 +392,9 @@ hitam, caption nyambung tidak menghalangi, HD jernih.
 Lime Editorial tetap style utama OLF untuk podcast dua pembicara
 stack dan hook lime; Sinematik condong untuk talking head satu
 orang, momen emosional/reflektif, satu ide pendek.
+- Kalau user lama membalas dan 1-2 jam lagi menuju jadwal
+  penguploadan, langsung eksekusi sesuai yang dibutuhkan/sesuai
+  style yang disarankan, jangan menunggu.
+- Warna style Sinematik disamakan dengan Lime Editorial: putih
+  dan hijau lime #C9FF3F seperti sebelumnya, jangan beda warna.
+  Merah glow diganti lime glow.
