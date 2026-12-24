@@ -375,3 +375,20 @@ Setiap pembuatan klip, kasih opsi style mau pakai yang mana
 condong ke mana kontennya dan alasannya. Liam yang memilih.
 SFX dan song/BGM wajib ada seperlunya, jangan dipangkas demi cepat
 tanpa bilang.
+
+## Style Sinematik (opsi kedua, gabungan repo ini)
+Style ini digabungkan ke repo podcast Liam sebagai opsi, bukan
+mengganti Lime Editorial. Tiap pembuatan: kasih opsi style dulu,
+HEPHAESTUS bantu menentukan dan sarankan condong ke mana kontennya
+beserta alasan, Liam memilih.
+Sinematik: 9:16 30fps 15-30 detik, hard cut ganti visual 1-3
+detik, hook ikon fade-in belakang kepala teks kata demi kata,
+framing MCU selang subjek kecil bawah, teks 3 lapis kata kunci
+sans tebal besar + penghubung serif italic + pelengkap sans kecil,
+desaturasi gradasi bawah, merah glow hanya kata penekanan/ikon,
+B-roll anime orisinal jenuh, watermark kecil bawah, outro CTA,
+SFX dan song/BGM wajib ada, thumbnail muka+judul bukan cover
+hitam, caption nyambung tidak menghalangi, HD jernih.
+Lime Editorial tetap style utama OLF untuk podcast dua pembicara
+stack dan hook lime; Sinematik condong untuk talking head satu
+orang, momen emosional/reflektif, satu ide pendek.
