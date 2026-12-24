@@ -368,3 +368,10 @@ closing glitch/fade + SFX, ending tuntas) dinilai Liam bagus.
 Untuk hari ini cukup, tambahan nanti. Skill ini siap diterapkan
 ke ORPHEUS apa adanya: baca skill.md + preferences.json +
 templates/ sebelum render, patuhi aturan mutlak, jangan seenaknya.
+
+## Opsi style tiap pembuatan (Liam)
+Setiap pembuatan klip, kasih opsi style mau pakai yang mana
+(mis. Lime Editorial OLF atau Sinematik), sekalian sarankan lebih
+condong ke mana kontennya dan alasannya. Liam yang memilih.
+SFX dan song/BGM wajib ada seperlunya, jangan dipangkas demi cepat
+tanpa bilang.
